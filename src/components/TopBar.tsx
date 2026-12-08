@@ -9,19 +9,19 @@ interface TopBarProps {
 export function TopBar({ onRefresh, isLoading, isSurvey = false }: TopBarProps) {
   return (
     <header className="sticky top-0 z-30 bg-white/95 backdrop-blur-sm border-b border-slate-200">
-      <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-8">
-        {/* Zone 1: Brand wordmark (single text element) */}
+      <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 min-h-16 py-2 flex items-center justify-between gap-3 sm:gap-6">
+        {/* Zone 1: Brand wordmark */}
         <a
           href="#overview"
-          className="font-display text-lg font-semibold tracking-tight text-slate-900 whitespace-nowrap shrink-0"
+          className="font-display text-sm sm:text-base font-semibold tracking-tight text-slate-900 leading-snug min-w-0 max-w-md line-clamp-2"
         >
-          SheetPulse
+          แบบสำรวจความพึงพอใจด้านความสะอาดและการปฏิบัติงานของพนักงานทำความสะอาด
         </a>
 
         {/* Zone 2: Concise single-line navigation links */}
         <nav
           aria-label="เมนูหลัก"
-          className="hidden lg:flex items-center gap-6 text-sm font-medium text-slate-600"
+          className="hidden xl:flex items-center gap-5 text-sm font-medium text-slate-600 shrink-0"
         >
           {isSurvey ? (
             <>
@@ -94,7 +94,7 @@ export function TopBar({ onRefresh, isLoading, isSurvey = false }: TopBarProps) 
       {/* Mobile / Tablet Quick Section Navigation Strip */}
       <nav
         aria-label="เมนูลัดบนมือถือ"
-        className="lg:hidden border-t border-slate-100 bg-slate-50/80 px-4 py-2 flex items-center gap-4 overflow-x-auto text-xs font-medium text-slate-600"
+        className="xl:hidden border-t border-slate-100 bg-slate-50/80 px-4 py-2 flex items-center gap-4 overflow-x-auto text-xs font-medium text-slate-600"
       >
         {isSurvey ? (
           <>
