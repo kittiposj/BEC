@@ -1,0 +1,6 @@
+{
+  "name": "SheetPulse — Google Sheets Real-time Dashboard",
+  "description": "Single-page real-time analytics dashboard for Google Sheets CSV data with dynamic column mapping, KPI summary cards, interactive charts, and searchable exportable data table.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
